@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+</head>
+<body>
+    <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="logo">
+          <img src="img/logo.png" alt="Логотип" />
+        </div>
+        <div class="hero-text">
+          <h1 class="animate__animated animate__fadeInDown">
+            С помощью нас<br>
+            вы сможете создать то, о чем <br>
+            <span class="main-word">желаете!</span>
+          </h1>
+          <p>Наши возможности + опыт позволят Вам достичь<br>огромного успеха. Мы верим в вас! И знаем это на<br>все 100%. Вас не остановить!</p>
+          <button class="btn animate__animated animate__bounceIn">Узнать больше...</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/header-img.png" alt="Phone image">
+      </div>
+    </div>
+  </section>
+
+  <section class="order-section">
+  <form id="orderForm" class="order-form" autocomplete="off">
+      <h2>Заказать продукт</h2>
+
+      <label for="productName">Название продукта</label>
+      <input type="text" id="productName" name="productName" />
+      <span id="productNameErr"></span>
+
+      <label for="productCount">Количество</label>
+      <input type="number" id="productCount" name="productCount" min="1" />
+      <span id="productCountErr"></span>
+
+      <label for="firstName">Имя</label>
+      <input type="text" id="firstName" name="firstName" />
+      <span id="firstNameErr"></span>
+
+      <label for="lastName">Фамилия</label>
+      <input type="text" id="lastName" name="lastName" />
+      <span id="lastNameErr"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" />
+      <span id="emailErr"></span>
+
+      <label for="city">Город</label>
+      <input type="text" id="city" name="city" />
+      <span id="cityErr"></span>
+
+      <label for="orderDate">Дата получения заказа</label>
+      <input type="date" id="orderDate" name="orderDate" />
+      <span id="orderDateErr"></span>
+
+      <label for="orderTime">Время получения заказа</label>
+      <input type="time" id="orderTime" name="orderTime" />
+      <span id="orderTimeErr"></span>
+
+      <button type="button" id="submitOrder">Заказать</button>
+    </form>
+    <div id="ordertResult"></div>
+  </section>
+
+  <section class="features-section">
+    <h2>Что Вам необходимо?</h2>
+    <div class="features">
+      <div class="feature-item">
+        <img src="img/f3.png" alt="Первый блок">
+        <h3>Первый блок</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+      </div>
+      <div class="feature-item">
+        <img src="img/f4.png" alt="Второй блок">
+        <h3>Второй блок</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+      </div>
+      <div class="feature-item">
+        <img src="img/f5.png" alt="Третий блок">
+        <h3>Третий блок</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="callback-section">
+    <form id="callbackForm" class="callback-form">
+      <h2>Форма заказа обратного звонка</h2>
+      <input type="text" id="userName" name="userName" required minlength="2" maxlength="20" placeholder="Имя">
+      <input type="tel" id="userTel" name="userTel" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Телефон (000-000-0000)">
+      <button type="submit" id="btnCallback">Отправить</button>
+    </form>
+    <div id="callbackResult"></div>
+  </section>
+
+  <footer>
+    <p>© Все на этом сайте защищено</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
